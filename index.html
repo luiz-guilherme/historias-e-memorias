@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coletânia – Histórias e Memórias da Turma do 5º Ano</title>
+  <meta name="description" content="Leia e baixe o livro Coletânia – Histórias e Memórias da Turma do 5º Ano (5ºB, 2026), organizado pela Pro Beatriz Moura.">
+  <meta name="theme-color" content="#8a6238">
+
+  <meta property="og:title" content="Coletânia – Histórias e Memórias da Turma do 5º Ano">
+  <meta property="og:description" content="Contos, poemas e crônicas escritos pela turma do 5ºB. Leia online ou baixe o livro.">
+  <meta property="og:type" content="book">
+  <meta property="og:image" content="assets/img/capa-frente.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📖%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#leitor">Ir para a leitura</a>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Coletânia – início">Coletânia</a>
+    <nav aria-label="Principal">
+      <a href="#leitor">Ler</a>
+      <a href="#sumario">Sumário</a>
+      <a href="#downloads">Downloads</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">Pro Beatriz Moura · 5ºB · 2026</p>
+        <h1>Coletânia</h1>
+        <p class="hero__sub">Histórias e Memórias <span>da Turma do 5º Ano</span></p>
+        <p class="hero__lead">
+          Contos, poemas e crônicas escritos pelos alunos ao longo do ano letivo —
+          uma pequena máquina do tempo para guardar e reler no futuro.
+        </p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#leitor" data-open="livro">📖 Ler o livro</a>
+          <a class="btn" href="assets/pdf/livro-coletania.pdf" download="Coletania-Historias-e-Memorias-5-Ano.pdf">⬇ Baixar PDF</a>
+        </div>
+      </div>
+      <figure class="hero__cover">
+        <img src="assets/img/capa-frente.jpg" alt="Capa do livro Coletânia – Histórias e Memórias da Turma do 5º Ano" width="644" height="910">
+      </figure>
+    </section>
+
+    <!-- LEITOR -->
+    <section id="leitor" class="section" aria-labelledby="leitor-titulo">
+      <h2 id="leitor-titulo">Leia online</h2>
+
+      <div class="tabs" role="tablist" aria-label="Escolha o arquivo">
+        <button role="tab" id="tab-livro" aria-selected="true" aria-controls="viewer" data-doc="livro">Livro (miolo)</button>
+        <button role="tab" id="tab-capa" aria-selected="false" aria-controls="viewer" data-doc="capa">Capa</button>
+      </div>
+
+      <div class="viewer" id="viewer" role="tabpanel" aria-labelledby="tab-livro">
+        <div class="toolbar">
+          <div class="group">
+            <button id="prev" title="Página anterior (←)" aria-label="Página anterior">‹</button>
+            <label class="pageinput">
+              <span class="sr">Ir para a página</span>
+              <input id="pageNum" type="number" min="1" value="1" inputmode="numeric">
+              <span>/ <b id="pageCount">–</b></span>
+            </label>
+            <button id="next" title="Próxima página (→)" aria-label="Próxima página">›</button>
+          </div>
+          <div class="group">
+            <button id="zoomOut" title="Diminuir zoom (−)" aria-label="Diminuir zoom">−</button>
+            <button id="zoomReset" title="Ajustar à tela (0)" class="zoomlabel">100%</button>
+            <button id="zoomIn" title="Aumentar zoom (+)" aria-label="Aumentar zoom">+</button>
+          </div>
+          <div class="group">
+            <button id="fullscreen" title="Tela cheia (F)" aria-label="Tela cheia">⛶</button>
+            <a id="downloadCurrent" class="dl" href="assets/pdf/livro-coletania.pdf" download="Coletania-Historias-e-Memorias-5-Ano.pdf">⬇ Baixar</a>
+          </div>
+        </div>
+
+        <div class="stage" id="stage" tabindex="0" aria-label="Página do documento">
+          <div class="status" id="status" role="status">Carregando…</div>
+          <canvas id="canvas"></canvas>
+        </div>
+
+        <p class="hint">Dica: use as setas ← → do teclado ou deslize a página no celular.</p>
+      </div>
+
+      <noscript>
+        <p class="noscript">O leitor precisa de JavaScript. Você pode
+          <a href="assets/pdf/livro-coletania.pdf">abrir o PDF diretamente</a>.</p>
+      </noscript>
+    </section>
+
+    <!-- SUMÁRIO -->
+    <section id="sumario" class="section" aria-labelledby="sumario-titulo">
+      <h2 id="sumario-titulo">Sumário</h2>
+      <p class="section__lead">Clique em uma história para abrir direto na página.</p>
+      <ol class="toc" id="toc"></ol>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section id="downloads" class="section" aria-labelledby="downloads-titulo">
+      <h2 id="downloads-titulo">Downloads</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/img/capa-frente.jpg" alt="" loading="lazy" width="160" height="226">
+          <div>
+            <h3>Livro completo</h3>
+            <p>40 páginas · PDF</p>
+            <a class="btn btn--primary" href="assets/pdf/livro-coletania.pdf" download="Coletania-Historias-e-Memorias-5-Ano.pdf">⬇ Baixar livro</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/img/capa-completa.jpg" alt="" loading="lazy" width="226" height="160" class="card__wide">
+          <div>
+            <h3>Capa (frente e verso)</h3>
+            <p>Arquivo para impressão · PDF</p>
+            <a class="btn btn--primary" href="assets/pdf/capa-coletania.pdf" download="Coletania-Capa.pdf">⬇ Baixar capa</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Prólogo:</strong> “Esta é a sua pequena máquina do tempo.” — 5ºB, turma de 2026.</p>
+    <p>Coletânia – Histórias e Memórias da Turma do 5º Ano · Pro Beatriz Moura</p>
+  </footer>
+
+  <!-- PDF.js (leitura do PDF no navegador) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
